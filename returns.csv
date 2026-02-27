@@ -1,0 +1,301 @@
+Order_ID,Return_Reason,Return_Date
+O1521,Poor quality,2024-06-07
+O1737,Not as described,2024-04-04
+O1740,Changed mind,2024-05-27
+O1660,Not as described,2024-05-09
+O1411,Poor quality,2024-04-02
+O1678,damaged,2024-05-29
+O1626,Not as described,2024-04-23
+O1513,Size issue,2024-03-09
+O1859,Damaged item,2024-03-22
+O1136,Defective product,2024-06-30
+O1811,Not as described,2024-06-07
+O1076,Defective product,2024-02-07
+O1636,Poor quality,2024-04-05
+O1973,Wrong size,2024-06-01
+O1938,Delivered late,2024-03-29
+O1899,Changed mind,2024-05-26
+O1280,Poor quality,2024-05-02
+O1883,Defective product,2024-04-01
+O1761,Defective product,2024-05-28
+O1319,Poor quality,2024-01-25
+O1549,Damaged item,2024-03-22
+O1174,Damaged item,2024-02-06
+O1371,Poor quality,2024-06-13
+O1527,Size issue,2024-01-18
+O1210,Size issue,2024-05-19
+O1235,Poor quality,2024-04-23
+O1101,Damaged item,2024-02-13
+O1986,Wrong size,2024-05-01
+O1902,Delivered late,2024-05-02
+O1947,Wrong size,2024-05-26
+O1346,Changed mind,2024-02-22
+O1139,damaged,2024-06-02
+O1621,Defective product,2024-05-13
+O1499,Wrong size,2024-05-07
+O1370,Changed mind,2024-07-08
+O1198,damaged,2024-05-14
+O1687,Defective product,2024-06-09
+O1584,Poor quality,2024-05-10
+O1901,Late delivery,2024-04-11
+O1059,Wrong size,2024-01-05
+O1328,Changed mind,2024-05-12
+O1096,Not as described,2024-04-02
+O1312,Wrong size,2024-03-25
+O1974,Delivered late,2024-04-17
+O1299,Late delivery,2024-03-17
+O1277,Delivered late,2024-03-24
+O1924,Damaged item,2024-02-03
+O1601,Late delivery,2024-03-21
+O1439,Size issue,2024-03-08
+O1837,Delivered late,2024-03-03
+O1570,Changed mind,2024-06-25
+O1879,Late delivery,2024-06-24
+O1261,damaged,2024-01-28
+O1578,Size issue,2024-07-04
+O1023,damaged,2024-04-12
+O1030,Delivered late,2024-03-08
+O1617,Late delivery,2024-01-21
+O1010,damaged,2024-06-27
+O1221,Poor quality,2024-01-28
+O1820,damaged,2024-03-02
+O1296,Changed mind,2024-02-21
+O1054,Changed mind,2024-02-11
+O1542,Defective product,2024-03-11
+O1209,Wrong size,2024-06-18
+O1604,Delivered late,2024-06-20
+O1692,Size issue,2024-01-22
+O1662,Defective product,2024-03-19
+O1866,Not as described,2024-05-30
+O1070,Changed mind,2024-04-06
+O1543,Not as described,2024-05-26
+O1107,Not as described,2024-04-18
+O1493,Changed mind,2024-03-26
+O1590,Delivered late,2024-03-23
+O1741,Wrong size,2024-07-04
+O1292,Size issue,2024-05-28
+O1289,Wrong size,2024-03-14
+O1652,Delivered late,2024-03-10
+O1039,Damaged item,2024-05-17
+O1589,Not as described,2024-04-01
+O1307,Delivered late,2024-04-09
+O1679,Size issue,2024-05-03
+O1066,Size issue,2024-01-28
+O1275,Damaged item,2024-04-08
+O1067,Late delivery,2024-06-23
+O1318,Defective product,2024-03-15
+O1548,damaged,2024-05-15
+O1998,Changed mind,2024-03-20
+O1714,Poor quality,2024-02-12
+O1753,Not as described,2024-03-13
+O1327,Defective product,2024-06-03
+O1382,Delivered late,2024-05-14
+O1451,Delivered late,2024-03-20
+O1522,Poor quality,2024-01-19
+O1218,Poor quality,2024-01-30
+O1787,damaged,2024-05-11
+O1436,Poor quality,2024-06-08
+O1764,Poor quality,2024-06-08
+O1088,Not as described,2024-04-17
+O1063,Late delivery,2024-03-02
+O1826,Delivered late,2024-04-10
+O1716,Size issue,2024-02-17
+O1351,Damaged item,2024-02-13
+O1936,Size issue,2024-06-17
+O1256,Changed mind,2024-05-19
+O1635,Wrong size,2024-03-25
+O1644,damaged,2024-06-02
+O1554,Size issue,2024-05-07
+O1959,Poor quality,2024-05-30
+O1168,Poor quality,2024-04-04
+O1917,Damaged item,2024-02-07
+O1528,Size issue,2024-06-26
+O1823,Defective product,2024-06-22
+O1985,Changed mind,2024-05-02
+O1816,Late delivery,2024-04-11
+O1086,Delivered late,2024-04-20
+O1432,Changed mind,2024-05-08
+O1184,Size issue,2024-06-28
+O1978,Damaged item,2024-02-29
+O1534,Delivered late,2024-04-26
+O1294,Poor quality,2024-05-02
+O1892,Damaged item,2024-03-26
+O1425,Poor quality,2024-04-16
+O1713,Size issue,2024-05-12
+O1260,Delivered late,2024-03-16
+O1237,Not as described,2024-03-26
+O1559,Damaged item,2024-06-19
+O1583,Defective product,2024-01-14
+O1445,Not as described,2024-06-15
+O1867,Size issue,2024-03-26
+O1800,damaged,2024-06-16
+O1599,Not as described,2024-05-31
+O1849,Late delivery,2024-03-22
+O1265,Damaged item,2024-03-21
+O1995,Size issue,2024-03-04
+O1529,Defective product,2024-02-01
+O1055,Not as described,2024-03-08
+O1120,Late delivery,2024-03-12
+O1215,Wrong size,2024-03-06
+O1025,Wrong size,2024-02-10
+O1072,Wrong size,2024-01-28
+O1044,Poor quality,2024-03-31
+O1247,damaged,2024-02-12
+O1721,Poor quality,2024-03-31
+O1281,Damaged item,2024-07-13
+O1893,Size issue,2024-05-06
+O1914,Not as described,2024-03-14
+O1810,damaged,2024-06-27
+O1244,damaged,2024-02-09
+O1822,Changed mind,2024-05-07
+O1321,Changed mind,2024-02-13
+O1643,Delivered late,2024-06-15
+O1158,Damaged item,2024-03-31
+O1977,Damaged item,2024-02-12
+O1429,Size issue,2024-01-15
+O1941,Wrong size,2024-04-24
+O1462,Wrong size,2024-04-03
+O1309,Size issue,2024-06-15
+O1697,Defective product,2024-06-07
+O1060,Poor quality,2024-02-11
+O1884,Wrong size,2024-04-07
+O1595,Wrong size,2024-04-25
+O1767,Defective product,2024-01-05
+O1649,Changed mind,2024-02-05
+O1650,Changed mind,2024-02-27
+O1865,Poor quality,2024-04-19
+O1668,Damaged item,2024-01-30
+O1298,Wrong size,2024-02-05
+O1689,Wrong size,2024-04-17
+O1314,Size issue,2024-04-22
+O1310,Size issue,2024-05-22
+O1361,Wrong size,2024-05-28
+O1479,Delivered late,2024-04-28
+O1110,Changed mind,2024-03-19
+O1989,Poor quality,2024-04-18
+O1486,Delivered late,2024-04-08
+O1363,Changed mind,2024-06-26
+O1254,Size issue,2024-02-19
+O1259,Poor quality,2024-02-23
+O1802,Defective product,2024-05-15
+O1677,Wrong size,2024-07-03
+O1494,Defective product,2024-04-01
+O1670,Late delivery,2024-06-19
+O1377,Changed mind,2024-02-23
+O1526,Changed mind,2024-02-13
+O1845,damaged,2024-06-24
+O1137,Changed mind,2024-03-10
+O1355,Poor quality,2024-04-12
+O1365,Late delivery,2024-03-18
+O1942,Not as described,2024-06-04
+O1749,Damaged item,2024-06-12
+O1948,Size issue,2024-05-14
+O1829,Late delivery,2024-01-25
+O1656,Defective product,2024-04-21
+O1199,Defective product,2024-01-10
+O1213,damaged,2024-02-25
+O1408,Defective product,2024-06-06
+O1332,Wrong size,2024-02-01
+O1208,Changed mind,2024-06-20
+O1613,Damaged item,2024-03-04
+O1078,damaged,2024-05-13
+O1029,Changed mind,2024-05-13
+O1535,damaged,2024-05-28
+O1695,Defective product,2024-02-10
+O1557,Late delivery,2024-02-14
+O1836,Size issue,2024-02-22
+O1596,Delivered late,2024-05-29
+O1165,Late delivery,2024-04-30
+O1918,Damaged item,2024-03-03
+O1495,Changed mind,2024-02-24
+O1824,Changed mind,2024-01-23
+O1065,Late delivery,2024-03-22
+O1141,Changed mind,2024-01-13
+O1925,Late delivery,2024-02-13
+O1827,Defective product,2024-01-28
+O1655,Changed mind,2024-02-03
+O1331,Damaged item,2024-02-01
+O1664,Wrong size,2024-06-20
+O1249,Changed mind,2024-03-27
+O1907,Not as described,2024-01-18
+O1708,damaged,2024-07-03
+O1305,Not as described,2024-01-13
+O1734,Defective product,2024-06-20
+O1975,Damaged item,2024-01-15
+O1049,Late delivery,2024-06-09
+O1896,damaged,2024-02-11
+O1002,Size issue,2024-03-18
+O1544,Delivered late,2024-05-27
+O1350,Wrong size,2024-04-09
+O1904,Poor quality,2024-01-12
+O1536,Defective product,2024-02-28
+O1344,Size issue,2024-01-16
+O1994,damaged,2024-05-22
+O1481,Poor quality,2024-06-03
+O1575,Poor quality,2024-06-26
+O1033,damaged,2024-01-17
+O1031,Wrong size,2024-03-22
+O1231,Not as described,2024-01-17
+O1963,Not as described,2024-04-29
+O1192,Wrong size,2024-01-27
+O1333,Delivered late,2024-03-31
+O1003,damaged,2024-05-01
+O1204,damaged,2024-03-29
+O1514,Late delivery,2024-04-29
+O1799,Delivered late,2024-04-18
+O1306,Not as described,2024-03-10
+O1109,Size issue,2024-05-17
+O1430,Delivered late,2024-03-13
+O1077,Wrong size,2024-04-29
+O1084,Defective product,2024-07-05
+O1286,Changed mind,2024-05-22
+O1082,Damaged item,2024-06-05
+O1991,damaged,2024-06-13
+O1789,Late delivery,2024-03-06
+O1894,Size issue,2024-03-04
+O1398,Changed mind,2024-04-15
+O1323,Size issue,2024-05-16
+O1519,Poor quality,2024-03-01
+O1916,Damaged item,2024-02-04
+O1922,Defective product,2024-05-23
+O1005,Not as described,2024-06-22
+O1731,Delivered late,2024-05-22
+O1465,Damaged item,2024-03-31
+O1097,Not as described,2024-02-21
+O1266,Size issue,2024-03-20
+O1357,Delivered late,2024-01-30
+O1868,Delivered late,2024-07-01
+O1798,Size issue,2024-01-09
+O1380,damaged,2024-05-23
+O1631,Damaged item,2024-01-16
+O1381,Defective product,2024-06-16
+O1490,Size issue,2024-06-12
+O1118,Delivered late,2024-03-01
+O1900,Changed mind,2024-06-14
+O1250,Changed mind,2024-04-15
+O1523,Defective product,2024-02-12
+O1009,damaged,2024-05-13
+O1196,damaged,2024-06-24
+O1603,damaged,2024-05-15
+O1081,Late delivery,2024-02-18
+O1783,Poor quality,2024-01-22
+O1587,Wrong size,2024-04-23
+O1797,Late delivery,2024-05-10
+O1239,Not as described,2024-05-04
+O1290,Defective product,2024-03-27
+O1211,Not as described,2024-04-11
+O1717,Damaged item,2024-04-20
+O1359,Late delivery,2024-05-10
+O1449,Poor quality,2024-05-21
+O1227,Wrong size,2024-05-06
+O1950,Damaged item,2024-05-01
+O1946,damaged,2024-04-25
+O1796,Not as described,2024-02-04
+O1501,Defective product,2024-02-07
+O1464,Late delivery,2024-05-10
+O1362,Not as described,2024-05-31
+O1468,Not as described,2024-03-13
+O1935,Delivered late,2024-06-16
+O1428,Changed mind,2024-01-26
+O1007,Damaged item,2024-02-07
+O1155,Poor quality,2024-01-17
